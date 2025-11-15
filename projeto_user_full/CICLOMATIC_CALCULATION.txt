@@ -1,0 +1,7 @@
+Cálculo da complexidade ciclomática
+
+E = 8 (arestas): N1->N2, N2->N3, N3->N4, N4->N5, N5->N6, N5->N7, N6->N8, N7->N8
+N = 8 (nós): N1..N8
+P = 1
+
+M = E - N + 2P = 8 - 8 + 2*1 = 2

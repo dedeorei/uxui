@@ -1,0 +1,19 @@
+NÓS (N1..N8):
+N1: Início do método verificarUsuario
+N2: Conectar ao BD (conectarBD())
+N3: Preparar statement (PreparedStatement)
+N4: Executar query (executeQuery)
+N5: Verificar rs.next()
+N6: True -> usuário encontrado
+N7: False -> usuário não encontrado
+N8: Fim/Retorno
+
+ARESTAS:
+N1->N2
+N2->N3
+N3->N4
+N4->N5
+N5->N6
+N5->N7
+N6->N8
+N7->N8
